@@ -1,0 +1,132 @@
+{
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true,
+  "privileges": [],
+  "dataRoles": [
+    {
+      "displayName": "Fecha",
+      "name": "category",
+      "kind": "Grouping"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "conditions": [
+        {
+          "category": {
+            "max": 1
+          }
+        }
+      ],
+      "categorical": {
+        "categories": {
+          "for": {
+            "in": "category"
+          },
+          "dataReductionAlgorithm": {
+            "window": {
+              "count": 30000
+            }
+          }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "general": {
+      "properties": {
+        "filter": {
+          "type": {
+            "filter": true
+          }
+        }
+      }
+    },
+    "appearance": {
+      "displayName": "Apariencia",
+      "properties": {
+        "accentColor": {
+          "displayName": "Color de acento",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontSize": {
+          "displayName": "Tamaño de fuente",
+          "type": {
+            "numeric": true
+          }
+        },
+        "showPresets": {
+          "displayName": "Mostrar atajos",
+          "type": {
+            "bool": true
+          }
+        },
+        "anchorToData": {
+          "displayName": "Usar la última fecha de los datos como «hoy»",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "presets": {
+      "displayName": "Atajos",
+      "properties": {
+        "today": {
+          "displayName": "Hoy",
+          "type": {
+            "bool": true
+          }
+        },
+        "last7": {
+          "displayName": "Últimos 7 días",
+          "type": {
+            "bool": true
+          }
+        },
+        "last30": {
+          "displayName": "Últimos 30 días",
+          "type": {
+            "bool": true
+          }
+        },
+        "thisMonth": {
+          "displayName": "Mes actual",
+          "type": {
+            "bool": true
+          }
+        },
+        "lastMonth": {
+          "displayName": "Mes anterior",
+          "type": {
+            "bool": true
+          }
+        },
+        "thisQuarter": {
+          "displayName": "Trimestre actual",
+          "type": {
+            "bool": true
+          }
+        },
+        "thisYear": {
+          "displayName": "Año actual",
+          "type": {
+            "bool": true
+          }
+        },
+        "all": {
+          "displayName": "Todo",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    }
+  }
+}

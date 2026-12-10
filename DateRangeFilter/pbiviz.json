@@ -1,0 +1,22 @@
+{
+  "visual": {
+    "name": "dateRangeFilter",
+    "displayName": "Filtro de fechas",
+    "guid": "dateRangeFilterA1B2C3D4E5F60718",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Segmentación de fechas con rango desde/hasta y atajos (hoy, últimos 7 días, mes actual, año actual...)",
+    "supportUrl": "https://example.com",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.11.2",
+  "author": {
+    "name": "Tu nombre",
+    "email": "tu@correo.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json"
+}

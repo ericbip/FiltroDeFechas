@@ -1,0 +1,19 @@
+{
+  "name": "date-range-filter",
+  "version": "1.0.0",
+  "description": "Segmentación de fechas (rango + atajos) para Power BI",
+  "scripts": {
+    "start": "pbiviz start",
+    "package": "pbiviz package",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "powerbi-models": "^2.2.0",
+    "powerbi-visuals-api": "~5.11.0",
+    "powerbi-visuals-utils-formattingmodel": "^7.1.0"
+  },
+  "devDependencies": {
+    "powerbi-visuals-tools": "^7.2.2",
+    "typescript": "^5.4.0"
+  }
+}
